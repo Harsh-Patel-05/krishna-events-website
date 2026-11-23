@@ -8,6 +8,8 @@ from pathlib import Path
 
 from PIL import Image
 
+import utils.transport
+import utils.session
 ROOT = Path(r"c:\Users\harsh\OneDrive\Personal\Krishna Events Website")
 ASSETS = Path(
     r"C:\Users\harsh\.cursor\projects\c-Users-harsh-OneDrive-Personal-Krishna-Events-Website\assets"
